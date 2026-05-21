@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "493481224903",
+    "firebase_url": "https://fir-login-8d315-default-rtdb.firebaseio.com",
+    "project_id": "fir-login-8d315",
+    "storage_bucket": "fir-login-8d315.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:493481224903:android:1a0a1725d424d754aeece2",
+        "android_client_info": {
+          "package_name": "com.abhishekviskotest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVHCp9YM60ZIIqwXfb0kV1gcO3kcyRUDQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:493481224903:android:1fe2537158fcb5b1aeece2",
+        "android_client_info": {
+          "package_name": "com.example.firebaselogin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVHCp9YM60ZIIqwXfb0kV1gcO3kcyRUDQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
